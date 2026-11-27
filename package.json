@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.23.0"},"description":"VLESS over WebSocket proxy for Northflank container service. Health endpoints are public; subscription is token-gated; the VLESS UUID is the auth.","engines":{"node":">=20"},"main":"server.js","name":"northflank-proxy","scripts":{"start":"node server.js"},"version":"1.0.0"}
